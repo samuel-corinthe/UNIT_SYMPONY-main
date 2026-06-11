@@ -22,7 +22,7 @@ docker --version
 docker compose version
 ```
 
-![Installation Docker](./capture-ecran/docker-install.png)
+![Installation Docker](./UNIT_SYMPONY-main/capture-ecran/docker-install.png)
 
 ### Composer
 
@@ -32,7 +32,7 @@ Vérification de l'installation de Composer :
 composer --version
 ```
 
-![Installation Composer](./capture-ecran/composer-intall.png)
+![Installation Composer](./UNIT_SYMPONY-main/capture-ecran/composer-intall.png)
 
 ---
 
@@ -88,7 +88,7 @@ Application disponible sur :
 http://localhost:8080
 ```
 
-![Welcome Symfony](./capture-ecran/welcome-symfony.png)
+![Welcome Symfony](./UNIT_SYMPONY-main/capture-ecran/welcome-symfony.png)
 
 ### Adminer
 
@@ -98,7 +98,7 @@ Accessible sur :
 http://localhost:8081
 ```
 
-![Adminer](./capture-ecran/adminer.png)
+![Adminer](./UNIT_SYMPONY-main/capture-ecran/adminer.png)
 
 ### phpMyAdmin
 
@@ -108,7 +108,7 @@ Accessible sur :
 http://localhost:8082
 ```
 
-![phpMyAdmin](./capture-ecran/phpmyadmin.png)
+![phpMyAdmin](./UNIT_SYMPONY-main/capture-ecran/phpmyadmin.png)
 
 ---
 
